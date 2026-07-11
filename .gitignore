@@ -1,0 +1,8 @@
+# Backups
+storage/backups/*.zip
+
+# Temporary scripts
+test_*.php
+list_*.php
+check_*.php
+debug_*.php
